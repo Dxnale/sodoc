@@ -2210,3 +2210,8 @@
 2026-12-30 23:44:37,253 [WARNING] No se pudo comprobar https://sodoc.embaven.cl/ (intento 3/3): Failed to perform, curl: (28) Connection timed out after 15003 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
 2026-12-30 23:44:37,253 [ERROR] El sitio https://sodoc.embaven.cl/ no respondió tras 3 intentos.
 2026-12-30 23:44:37,254 [WARNING] Fail: El sitio https://sodoc.embaven.cl/ no está funcionando correctamente.
+2026-12-31 05:48:05,486 [WARNING] No se pudo comprobar https://sodoc.embaven.cl/ (intento 1/3): Failed to perform, curl: (28) Connection timed out after 15002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-12-31 05:48:21,489 [WARNING] No se pudo comprobar https://sodoc.embaven.cl/ (intento 2/3): Failed to perform, curl: (28) Connection timed out after 15002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-12-31 05:48:38,492 [WARNING] No se pudo comprobar https://sodoc.embaven.cl/ (intento 3/3): Failed to perform, curl: (28) Connection timed out after 15002 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+2026-12-31 05:48:38,492 [ERROR] El sitio https://sodoc.embaven.cl/ no respondió tras 3 intentos.
+2026-12-31 05:48:38,492 [WARNING] Fail: El sitio https://sodoc.embaven.cl/ no está funcionando correctamente.
